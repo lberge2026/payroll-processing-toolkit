@@ -40,9 +40,9 @@ function processPayroll(employees) {
 employees.forEach(employee => {
     const payroll = processPayroll(employee);
     console.log(`\nEmployee Name: ${payroll.name}`);
-    console.log(`Base Pay: $${payroll.basePay}`);
-    console.log(`Overtime Pay: $${payroll.overtimePay}`);
-    console.log(`Gross Pay: $${payroll.grossPay}`);
-    console.log(`Taxes (15% Tax Rate): $${payroll.taxes}`);
-    console.log(`Net Pay: $${payroll.netPay}`);
+    console.log(`Base Pay: $${payroll.basePay.toFixed(2)}`);
+    console.log(`Overtime Pay: $${payroll.overtimePay.toFixed(2)}`);
+    console.log(`Gross Pay: $${payroll.grossPay.toFixed(2)}`);
+    console.log(`Taxes (15% Tax Rate): $${payroll.taxes.toFixed(2)}`);
+    console.log(`Net Pay: $${payroll.netPay.toFixed(2)}`);
 });
